@@ -1,0 +1,1 @@
+Welcome to the mentor-night-site wiki! You can find design notes and documentation in this section. Developers can find build instructions on the README.
