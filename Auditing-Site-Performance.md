@@ -8,8 +8,8 @@ At the start of the project, the template site we used scored above 95 on every 
 ## Score History
 Settings: Cleared storage, simulated throttling, Performance score averaged over 3 tries
 ***
-**10/10/2020: site using starter template, no real content**
-> Performance: 100.0 mobile and desktop
-> Accessibility: 97 mobile and desktop
-> Best Practices: 100 mobile and desktop
-> SEO: 98 mobile, 100 desktop
+> **10/10/2020: site using starter template, no real content**  
+> Performance: 100.0 mobile and desktop  
+> Accessibility: 97 mobile and desktop  
+> Best Practices: 100 mobile and desktop  
+> SEO: 98 mobile, 100 desktop  
