@@ -6,10 +6,8 @@ Currently there are no plans to add this audit to the build process, but this to
 At the start of the project, the template site we used scored above 95 on every Lighthouse score. We expect that as the project evolves, those scores should stay that way.
 
 ## Score History
-Settings: Cleared storage, simulated throttling, Performance score averaged over 3 tries
+Settings: Cleared storage, simulated throttling, Performance score averaged over 3 tries, scores given for (Mobile, Desktop)
 ***
-> **10/10/2020: site using starter template, no real content**  
-> Performance: 100.0 mobile and desktop  
-> Accessibility: 97 mobile and desktop  
-> Best Practices: 100 mobile and desktop  
-> SEO: 98 mobile, 100 desktop  
+| Date | Site Status | Performance | Accessibility | Best Practices | SEO |
+| --- | --- | --- | --- | --- | --- |
+| 10/10/2020 | Site using starter template, no real content | (100, 100) | (97, 97) | (100, 100) | (98, 100) |
