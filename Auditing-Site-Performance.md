@@ -5,6 +5,8 @@ Currently there are no plans to add this audit to the build process, but this to
 
 At the start of the project, the template site we used scored above 95 on every Lighthouse score. We expect that as the project evolves, those scores should stay that way.
 
+This page is the result of a documentation ticket: https://github.com/nashvillefcc/mentor-night-site/issues/12
+
 ## Score History
 Settings: Cleared storage, simulated throttling, Performance score averaged over 3 tries, scores given for (Mobile, Desktop)
 ***
